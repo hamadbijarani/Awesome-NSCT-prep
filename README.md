@@ -60,25 +60,7 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 
 **Section II (25% of Part A):** 3 Domain Core courses of your own BS programme (8.33% each) — programme fixed at registration. See the framework PDF appendices for each programme.
 
-<details>
-<summary>Earlier portal listing (Areas of Competencies page) — still on nsct.hec.gov.pk</summary>
 
-The [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) page (also [PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf)) lists 149 topics under 10 areas with a different weighting (Problem Solving 20%, OS/Cyber 5%, others 10%). It remains a useful topic checklist, but for the 2027 paper structure/weighting follow the 2027 Framework above.
-
-| Area | Weight | Topics |
-|---|---|---|
-| Problem Solving & Analytical Skills | 20% | 16 |
-| Programming (C++ / Java / Python) | 10% | 16 |
-| Data Structures & Algorithms | 10% | 12 |
-| Databases | 10% | 17 |
-| Software Engineering | 10% | 16 |
-| Web Development | 10% | 17 |
-| Computer Networks & Cloud Computing | 10% | 10 |
-| AI / ML & Data Analytics | 10% | 17 |
-| Operating Systems | 5% | 12 |
-| Cyber Security | 5% | 16 |
-
-</details>
 
 **2026 national average by area** (from the [HEC Overview Report](https://www.hec.gov.pk/english/scholarshipsgrants/Documents/Complete%20NSCT%20Report%20and%20Analytics.pdf)): Web Development 54.1, AI/ML 50.8, Software Engineering 50.1, Problem Solving 49.1, Programming 47.8, Cyber Security 47.2, Databases 42.3, DSA 40.2, Networks & Cloud 39.6, **Operating Systems 33.8** (weakest nationwide). National average overall: 46.28/100. Use this to prioritise besides the weightages.
 
