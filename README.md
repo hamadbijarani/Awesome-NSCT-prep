@@ -43,22 +43,42 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 | Syllabus | 10 Computing Core areas (Section I) + programme-specific Domain Core (Section II). Public competency/topic list (149 topics) is on the HEC portal (table below). The 2027 framework also maps questions to Seoul Accord graduate attributes and industry-readiness competencies. |
 | Registration / fee | Through your university's **NSCT focal person**, then the [official portal](https://nsct.hec.gov.pk). 2026 was free; 2027 fee not announced. 2026 process required photo upload + preferred test city — follow the 2027 student guide when published. |
 
-**Official published weightages (Section I / Computing Core)** — from HEC's [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) page (verified 8 Dec 2026; unchanged in the Dec 2026 framework). Topic counts are HEC's own, summing to 149. In the 2027 framework these 10 core courses make up **75% of Part A** (10% each); the remaining 25% is your programme's 3 Domain Core courses (Section II).
+**2027 blueprint (Section I / Computing Core, 75% of Part A)** — per the official [NSCT 2027 Framework](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf) (Table 3.1). Each carries 10% of Section I:
 
-| Area                                | Weight  | Official topics |
-| ----------------------------------- | ------- | --------------- |
-| Problem Solving & Analytical Skills | **20%** | 16              |
-| Programming (C++ / Java / Python)   | 10%     | 16              |
-| Data Structures & Algorithms        | 10%     | 12              |
-| Databases                           | 10%     | 17              |
-| Software Engineering                | 10%     | 16              |
-| Web Development                     | 10%     | 17              |
-| Computer Networks & Cloud Computing | 10%     | 10              |
-| AI / ML & Data Analytics            | 10%     | 17              |
-| Operating Systems                   | **5%**  | 12              |
-| Cyber Security                      | **5%**  | 16              |
+| Section I course (common to all) | Weight in Section I |
+|---|---|
+| Programming Fundamentals | 10% |
+| Object Oriented Programming | 10% |
+| Database Systems | 10% |
+| Data Structures | 10% |
+| Information Security | 10% |
+| Artificial Intelligence | 10% |
+| Computer Networks | 10% |
+| Software Engineering | 10% |
+| Operating Systems | 10% |
+| Analysis of Algorithms | 10% |
 
-> Some third-party guides claim HEC never published weightages. The official Areas of Competencies page does publish them; always verify there, and treat any cycle change as unannounced until it appears on `nsct.hec.gov.pk` or in your student guide.
+**Section II (25% of Part A):** 3 Domain Core courses of your own BS programme (8.33% each) — programme fixed at registration. See the framework PDF appendices for each programme.
+
+<details>
+<summary>Earlier portal listing (Areas of Competencies page) — still on nsct.hec.gov.pk</summary>
+
+The [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) page (also [PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf)) lists 149 topics under 10 areas with a different weighting (Problem Solving 20%, OS/Cyber 5%, others 10%). It remains a useful topic checklist, but for the 2027 paper structure/weighting follow the 2027 Framework above.
+
+| Area | Weight | Topics |
+|---|---|---|
+| Problem Solving & Analytical Skills | 20% | 16 |
+| Programming (C++ / Java / Python) | 10% | 16 |
+| Data Structures & Algorithms | 10% | 12 |
+| Databases | 10% | 17 |
+| Software Engineering | 10% | 16 |
+| Web Development | 10% | 17 |
+| Computer Networks & Cloud Computing | 10% | 10 |
+| AI / ML & Data Analytics | 10% | 17 |
+| Operating Systems | 5% | 12 |
+| Cyber Security | 5% | 16 |
+
+</details>
 
 **2026 national average by area** (from the [HEC Overview Report](https://www.hec.gov.pk/english/scholarshipsgrants/Documents/Complete%20NSCT%20Report%20and%20Analytics.pdf)): Web Development 54.1, AI/ML 50.8, Software Engineering 50.1, Problem Solving 49.1, Programming 47.8, Cyber Security 47.2, Databases 42.3, DSA 40.2, Networks & Cloud 39.6, **Operating Systems 33.8** (weakest nationwide). National average overall: 46.28/100. Use this to prioritise besides the weightages.
 
@@ -69,7 +89,7 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 - [Official NSCT portal](https://nsct.hec.gov.pk) — registration, notices, results; the only authoritative source. *As of 8 Dec 2026 it still shows the 2026 schedule.*
 - [HEC: NSCT-2027 Framework & Important Updates](https://www.hec.gov.pk/english/HECAnnouncements/Pages/NSCT-2027.aspx) — **new (Dec 2026)**: official announcement that the 2027 framework is approved; confirms 23–24 Jan 2027 and mandatory participation.
 - [NSCT 2027 Framework, Design & Specification (PDF)](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf) — **new official document**: full test design (Part A/B, Section I/II, cognitive levels, GA mapping, sample questions, prompt-writing rubric, course contents).
-- [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) — the **official topic list (149 topics) and weightages** for all 10 core areas. Use this as your syllabus.
+- [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) — official portal topic list (149 topics across 10 areas). Useful as a topic checklist; for 2027 paper weighting/structure use the Framework PDF above.
 - [Areas of Competencies — official PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf) — same list as a PDF (linked from VU notices); handy offline.
 - [Student Guide (PDF)](https://nsct.hec.gov.pk/Student%20Guide.pdf) — registration steps and rules (2026 cycle).
 - [Focal Person User Guide (PDF)](https://nsct.hec.gov.pk/Focal%20Person%20User%20Guide.pdf) — how your university registers you.
