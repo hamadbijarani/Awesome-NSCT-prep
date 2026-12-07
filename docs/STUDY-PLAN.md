@@ -1,13 +1,15 @@
 # An 8-week NSCT study plan
 
-Built for the ~8 weeks between late November 2026 and the tentative NSCT dates of **23–24 January 2027**. Adjust to your own semester load and confirm every date with your university's NSCT focal person.
+Built for the weeks leading to the **23–24 January 2027** main sitting (HEC announced). Adjust to your own semester load and confirm dates/registration with your university's NSCT focal person.
 
 ## Ground rules
 
-- **Weights first, weak areas second.** Problem Solving is 20%; the seven core areas are 10% each; OS and Cyber are 5% each. In 2026 the lowest national averages were OS (33.8), Networks (39.6), DSA (40.2) and Databases (42.3) — these are cheap marks if revised.
+- **Know the 2027 format.** Per the official [NSCT 2027 Framework](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf): 2 hrs 30 min total. **Part A (2 hrs)** = ~50–70 MCQs, no negative marking; Section I (75%) is the 10 Computing Core courses (same for everyone), Section II (25%) is 3 Domain Core courses of *your* BS programme. **Part B (30 min)** = one prompt-writing task (300–600 words), graded on rubric C1–C5.
+- **Weights first, weak areas second.** In Section I the 10 core areas are 10% each (per the HEC competency list). In 2026 the lowest national averages were OS (33.8), Networks (39.6), DSA (40.2) and Databases (42.3) — cheap marks if revised.
+- **Don't ignore Section II.** Your programme's 3 Domain Core courses are 25% of Part A. Check the framework PDF appendix for your programme and revise those courses.
 - **One bank for volume, one mock engine for timing.** Use [nsctprep.dev](https://nsctprep.dev) (or the local 2,170-MCQ bank) for topic practice and [nscttest.com](https://nscttest.com) / [nscttestpreparation.online](https://nscttestpreparation.online/) for full-length mocks.
-- **Keep an error log.** For every wrong answer, write the topic, the rule, and why you got it wrong. Revisit it in weeks 7–8.
-- **No official past papers exist.** Anything sold as one is fake. Practice from the [official competency list](https://nsct.hec.gov.pk/AreasOfCompetencies) ([PDF version](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf)).
+- **Keep an error log.** For every wrong answer, write the topic, the rule, and why you got it wrong. Revisit it in the final week.
+- **No official past papers exist.** Anything sold as one is fake. Practice from the [official competency list](https://nsct.hec.gov.pk/AreasOfCompetencies) ([PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf)) and the [2027 framework](https://www.hec.gov.pk/english/HECAnnouncements/Pages/NSCT-2027.aspx).
 
 ## Week 1 — Diagnostic + Problem Solving
 
@@ -43,22 +45,23 @@ Built for the ~8 weeks between late November 2026 and the tentative NSCT dates o
 
 ## Week 6 — First mock block
 
-- Two full 100-Q/120-min mocks this week, in a quiet room, on a screen (the real test is CBT).
-- Spend the rest of the week **only on the error log**, re-testing the weak topics in the quiz builder.
-- Re-read the 5% subjects' cheat sheets — quick marks.
+- Two full timed mocks this week (simulate 2 hrs for Part A; 2026-style 100-Q/120-min mocks are still good practice). Do them on a screen (real test is CBT).
+- Practice **Part B** once: write a 300–600 word prompt for a messy scenario (cover context, unknowns, trade-offs, design, evaluation, tool limits — rubric C1–C5).
+- Spend the rest of the week on the **error log**, re-testing weak topics.
 
 ## Week 7 — Mock block two
 
-- Two or three full mocks. Target: finish in ~105 minutes with 10–15 minutes for review.
+- Two or three full mocks. Target: finish Part A with 10–15 minutes to review.
 - Re-test every topic where accuracy is below ~70%.
-- Use [flashcards](https://nsctprep.com/flashcards) and your own subject cheat sheets for spaced recall.
+- Revise your programme's **Section II Domain Core** courses (25% of Part A).
+- Use [flashcards](https://nsctprep.com/flashcards) and cheat sheets for spaced recall.
 
 ## Week 8 — Taper
 
 - One final mock early in the week; no new topics after that.
-- Light revision: cheat sheets, error log, subnetting/Complexity quick drills.
+- Light revision: cheat sheets, error log, subnetting/complexity quick drills, one Part B prompt draft.
 - Confirm registration, roll-number slip, centre, reporting time and ID requirements with your focal person.
-- Sleep properly the night before. Attempt every question — no negative marking was reported in 2026, but confirm in the 2027 student guide.
+- Sleep properly. Attempt every question — **no negative marking** (official framework).
 
 ## Weekly template
 

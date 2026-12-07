@@ -10,6 +10,8 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 
 > [!IMPORTANT]
 > This is an **unofficial, community-maintained** list. It is not affiliated with HEC, PSEB, P@SHA, MoITT, NCEAC, Virtual University or the Education Testing Council. There are **no official NSCT past papers** — April 2026 was the first sitting. Treat every third-party MCQ as practice, and verify answers against your own course notes. Registration runs through your university's NSCT focal person.
+>
+> **Dec 2026 update:** HEC published the official [NSCT-2027 Framework & Important Updates](https://www.hec.gov.pk/english/HECAnnouncements/Pages/NSCT-2027.aspx) and the [NSCT 2027 Framework, Design & Specification (PDF)](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf). The test structure is now clarified (see below). The [nsct.hec.gov.pk](https://nsct.hec.gov.pk) portal still shows the 2026 schedule as of 8 Dec 2026 — always follow your university focal person and the HEC announcements page for registration.
 
 ## Contents
 
@@ -29,19 +31,20 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 
 ## Exam basics
 
-| Item                 | What is known (verified 24 Nov 2026)                                                                                                                                                                                |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Full form            | National Skill Competency Test (NSCT)                                                                                                                                                                               |
-| Owner / testing body | HEC with MoITT, PSEB, P@SHA and NCEAC. Virtual University ran the 2026 computer-based test; the 2027 APP announcement also names the Education Testing Council. Confirm the exam-day body on your roll number slip. |
-| Who sits it          | All 7th & 8th semester students of computing/IT programmes (CS, IT, SE, AI, Data Science and related) at HEC-recognised universities, including sub-campuses and affiliated colleges                                |
-| 2027 dates           | 23–24 January 2027 (**tentative**, announced via APP on 10 Nov 2026). As of 24 Nov 2026 the official portal still shows the 2026 schedule; registration window and fee are not announced.                           |
-| Format               | First sitting (April 2026): 100 MCQs / 100 marks / 120 minutes, CBT (reported by ProPakistani; HEC has not published 2027 specifics)                                                                                |
-| Negative marking     | None reported in 2026 by secondary sources; not officially published                                                                                                                                                |
-| Past papers          | **NA**                                                                                                                                                                                                              |
-| Syllabus             | 10 competency areas / **149 topics**, with weightages published by HEC (table below). No 2027 revision published yet.                                                                                               |
-| Registration         | Through your university's **NSCT focal person**, then the [official portal](https://nsct.hec.gov.pk). Check the portal and your university notice regularly.                                                        |
+| Item | What is known (verified 8 Dec 2026) |
+|---|---|
+| Full form | National Skill Competency Test (NSCT) |
+| Owner / testing body | HEC with MoITT, PSEB, P@SHA and NCEAC. Virtual University is the testing body for the CBT; the Education Testing Council is also named in the 2027 announcement. |
+| Who sits it | **Mandatory** for every 7th or 8th-semester student of an accredited BS computing programme (10 programmes: CS, SE, AI, DS, IT, Cyber Security, CE, Information Systems, Bioinformatics, Multimedia & Gaming), across all campuses and affiliated colleges. |
+| 2027 dates | **23–24 January 2027** (main sitting, announced by HEC). A **second sitting later in the year** is for score improvement (different paper, same blueprint, equated scores). As of 8 Dec 2026 the [portal](https://nsct.hec.gov.pk) still shows the 2026 schedule — watch HEC/your focal person for registration opening. |
+| Format (2027 framework) | **2 hrs 30 min, one sitting.** **Part A (2 hrs):** CBT MCQs, single best answer (A–D), ~50–70 questions, equal marks, **no negative marking**, no calculator. **Section I (75% of Part A):** 10 Computing Core courses (10% each), same for everyone. **Section II (25% of Part A):** 3 Domain Core courses of *your own* BS programme (8.33% each); programme fixed at registration. **Part B (30 min):** one prompt-writing task (300–600 words) graded by rubric (C1–C5), 100 marks, plain text, no internet/AI. Code in C/C++, Java, Python, SQL only. |
+| 2026 format (reference) | April 2026: 100 MCQs / 100 marks / 120 minutes (reported). 2026 had no Part B prompt-writing task. |
+| Negative marking | None (official framework: "Equal marks per question; no negative marking"). |
+| Past papers | **None official.** April 2026 was the first sitting; anyone selling an "official past paper" is not selling an HEC document. |
+| Syllabus | 10 Computing Core areas (Section I) + programme-specific Domain Core (Section II). Public competency/topic list (149 topics) is on the HEC portal (table below). The 2027 framework also maps questions to Seoul Accord graduate attributes and industry-readiness competencies. |
+| Registration / fee | Through your university's **NSCT focal person**, then the [official portal](https://nsct.hec.gov.pk). 2026 was free; 2027 fee not announced. 2026 process required photo upload + preferred test city — follow the 2027 student guide when published. |
 
-**Official published weightages** — from HEC's [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) page (verified 24 Nov 2026; no revised 2027 figures published). Topic counts are the HEC's own, summing to 149:
+**Official published weightages (Section I / Computing Core)** — from HEC's [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) page (verified 8 Dec 2026; unchanged in the Dec 2026 framework). Topic counts are HEC's own, summing to 149. In the 2027 framework these 10 core courses make up **75% of Part A** (10% each); the remaining 25% is your programme's 3 Domain Core courses (Section II).
 
 | Area                                | Weight  | Official topics |
 | ----------------------------------- | ------- | --------------- |
@@ -64,14 +67,17 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 
 **Syllabus, registration and notices**
 
-- [Official NSCT portal](https://nsct.hec.gov.pk) — registration, notices, results; the only authoritative source. Currently still displays the 2026 schedule.
-- [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) — the **official topic list (149 topics) and weightages** for all 10 areas. Use this as your syllabus.
-- [Areas of Competencies — official PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf) — the same list as a PDF, linked from the VU notices; handy offline.
-- [Student Guide (PDF)](https://nsct.hec.gov.pk/Student%20Guide.pdf) — registration steps and rules.
+- [Official NSCT portal](https://nsct.hec.gov.pk) — registration, notices, results; the only authoritative source. *As of 8 Dec 2026 it still shows the 2026 schedule.*
+- [HEC: NSCT-2027 Framework & Important Updates](https://www.hec.gov.pk/english/HECAnnouncements/Pages/NSCT-2027.aspx) — **new (Dec 2026)**: official announcement that the 2027 framework is approved; confirms 23–24 Jan 2027 and mandatory participation.
+- [NSCT 2027 Framework, Design & Specification (PDF)](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf) — **new official document**: full test design (Part A/B, Section I/II, cognitive levels, GA mapping, sample questions, prompt-writing rubric, course contents).
+- [Areas of Competencies](https://nsct.hec.gov.pk/AreasOfCompetencies) — the **official topic list (149 topics) and weightages** for all 10 core areas. Use this as your syllabus.
+- [Areas of Competencies — official PDF](https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf) — same list as a PDF (linked from VU notices); handy offline.
+- [Student Guide (PDF)](https://nsct.hec.gov.pk/Student%20Guide.pdf) — registration steps and rules (2026 cycle).
 - [Focal Person User Guide (PDF)](https://nsct.hec.gov.pk/Focal%20Person%20User%20Guide.pdf) — how your university registers you.
-- [HEC's official NSCT 2027 announcement post](https://www.facebook.com/HECPakistan2002/posts/1577454784421504/) — mandatory-participation notice and tentative dates (HEC's verified Facebook page; also carried by APP on 10 Nov 2026).
-- [Virtual University NSCT notice](https://www.vu.edu.pk/NewsDetails?NewsId=9417&type=) and [mandatory registration notice](https://www.vu.edu.pk/NewsDetails?NewsId=9419) — latest published VU notices (2026 cycle); they contain the official competency-PDF link and registration steps.
-- VU NSCT help desk (from the official VU notices): `focalperson-nsct@vu.edu.pk` · 042-99204760 / 042-99203899 · WhatsApp 03000656905/06/07/08.
+- [HEC NSCT 2027 announcement post (Facebook)](https://www.facebook.com/HECPakistan2002/posts/1577454784421504/) — mandatory-participation notice and tentative dates (HEC verified page).
+- [VU NSCT notice](https://www.vu.edu.pk/NewsDetails?NewsId=9417&type=) and [mandatory registration notice](https://www.vu.edu.pk/NewsDetails?NewsId=9419) — VU 2026-cycle notices with competency-PDF link and registration steps.
+- [VU: HEC delegation finalizes preparations for NSCT-II](https://vu.edu.pk/NewsDetails.aspx?NewsId=9578&type=) — **new (Nov 2026)**: HEC/VU coordination for NSCT-II (registration, centre allocation, test administration).
+- VU NSCT help desk (from official VU notices): `focalperson-nsct@vu.edu.pk` · 042-99204760 / 042-99203899 · WhatsApp 03000656905/06/07/08.
 
 **Results, report and advisories (all 2026 cycle, all live as of 24 Nov 2026)**
 
@@ -94,6 +100,7 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 | [Prep With Umar](https://prepwithumar.com/)                  | 1,000 explained MCQs, mocks weighted like the real paper, 3 difficulty levels, dashboard across 149 topics                                                                                                                                  | Free                       |
 | [Prepzy](https://prepzy.tech/nsct)                           | 60-minute timed quiz: 70 fixed MCQs + 30 AI-generated MCQs; per-email attempt record. **Verify AI answers.**                                                                                                                                | Free trial, email required |
 | [DevDiary NSCT mock](https://www.devdiary.live/nsct-mock/)   | 60 checked questions / 72 minutes, per-area score — good for a quick baseline                                                                                                                                                               | Free                       |
+| [NSCT Pakistan — nsctpakistan.com](https://nsctpakistan.com) | New site aligned to the 2027 framework: paper-pattern explainer, 10 core-subject + programme-wise syllabus, prompt-writing (Part B) guide, demo test, notes, video lectures and progress tracking | Freemium |
 | [T4Tutorials NSCT hub](https://t4tutorials.pk/nsct/)         | Topic-wise MCQ pages for all 10 areas (Network Layer, Query Optimization, Concurrency Control, DSA, etc.); online free, optional ~PKR 500 PDF                                                                                               | Free online                |
 
 ## 3. Open-source repos
@@ -134,6 +141,9 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 
 ## 5. Study plans, guides & exam analysis
 
+- [HEC NSCT 2027 Framework, Design & Specification (PDF)](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf) — **official source of truth** for the 2027 paper structure, Part B rubric, and programme domain cores.
+- [NSCT Pakistan: eligibility, registration, fee & dates](https://nsctpakistan.com/nsct-eligibility-registration) — clear summary of the 2027 framework (sittings, programmes, what's still unannounced).
+- [NSCT Prep: 2027 registration guide](https://www.nsctprep.dev/nsct-registration) — step-by-step registration checklist based on official notices.
 - [HEC NSCT 2027: the full guide — DevDiary](https://www.devdiary.live/guides/hec-nsct-2027-mandatory-test-what-to-revise/) — honest, sourced answers on eligibility, format, degree fears and registration (the guide in your local folder).
 - [NSCT Test Preparation: Pattern, Syllabus and a 6-Week Study Plan — Ezitech](https://ezitech.org/nsct-test-preparation/) — well-sourced plan; 2026 area averages and score bands included.
 - [NSCT Prep blog](https://nsctprep.dev/blog) — [30-day weightage plan](https://nsctprep.dev/blog/nsct-last-30-days-plan), [10 study tips](https://nsctprep.dev/blog/top-10-study-tips-nsct), [self-assessment](https://nsctprep.dev/blog/self-assessment-exam-preparation), [time management](https://nsctprep.dev/blog/time-management-tips-nsct), [MCQ strategy](https://nsctprep.dev/blog/mcq-strategies-guide), plus a revision guide for each of the 10 subjects.
@@ -231,12 +241,12 @@ These are the long-form courses and practice sites to use **when a topic is weak
 
 See the full [8-week study plan](docs/STUDY-PLAN.md). Short version:
 
-1. **Day 1** — read the official competency list, then take a baseline timed mock (nscttest.com / DevDiary / nscttestpreparation.online). Record per-area scores.
-2. **Weeks 1–5** — work by weight: Problem Solving (20%) first, then the seven 10% areas, then OS & Cyber (5%). For each topic: notes → nsctprep.dev topic MCQs → T4Tutorials MCQs → log every mistake.
-3. **Weeks 6–7** — two or three full 100-Q/120-min mocks per week; revise the error log, not whole subjects.
-4. **Week 8** — cheat sheets and flashcards, one final early-week mock, then light revision. Keep test day calm and confirm your roll-number slip/centre.
+1. **Day 1** — read the [2027 framework PDF](https://www.hec.gov.pk/english/HECAnnouncements/Documents/NSCT/NSCT%202027%20-%20%20Framework%2C%20Design%20and%20Specification.pdf) and [competency list](https://nsct.hec.gov.pk/AreasOfCompetencies), then take a baseline timed mock. Record per-area scores.
+2. **Weeks 1–5** — cover all 10 Section-I core courses + your programme's 3 Section-II Domain Core courses (25% of Part A). For each topic: notes → topic MCQs → log every mistake.
+3. **Weeks 6–7** — 2–3 full timed mocks/week; practice one Part B prompt-writing task (30 min, C1–C5 rubric); revise the error log, not whole subjects.
+4. **Week 8** — cheat sheets/flashcards, one final mock, light revision. Confirm roll-number slip/centre with your focal person.
 
-**Prioritisation tip:** beyond the 20% weight, 2026 averages show OS, Networks, DSA and Databases as the weakest areas nationally — easy marks if you revise them.
+**Prioritisation tip:** 2026 averages were weakest in OS (33.8), Networks (39.6), DSA (40.2) and Databases (42.3) — easy marks if revised. Also don't ignore Part B (prompt writing) — it's new in 2027.
 
 ## Duplicates & low-value resources
 
