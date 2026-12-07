@@ -25,7 +25,6 @@ Built for Pakistani CS/IT students sitting NSCT 2027 (tentatively **23–24 Janu
 - [7. Subject-by-subject learning resources](#7-subject-by-subject-learning-resources)
 - [8. Communities](#8-communities)
 - [9. Study plan & strategy](#9-study-plan--strategy)
-- [Duplicates & low-value resources](#duplicates--low-value-resources)
 - [Contributing](#contributing)
 - [Disclaimer & license](#disclaimer--license)
 
@@ -247,14 +246,6 @@ See the full [8-week study plan](docs/STUDY-PLAN.md). Short version:
 4. **Week 8** — cheat sheets/flashcards, one final mock, light revision. Confirm roll-number slip/centre with your focal person.
 
 **Prioritisation tip:** 2026 averages were weakest in OS (33.8), Networks (39.6), DSA (40.2) and Databases (42.3) — easy marks if revised. Also don't ignore Part B (prompt writing) — it's new in 2027.
-
-## Duplicates & low-value resources
-
-- [C0de-N1nja/NSCT-Preparation](https://github.com/C0de-N1nja/NSCT-Preparation) and the [DEV article](https://dev.to/muhammad_rehan_2412/nsct-2026-complete-preparation-guide-free-mcq-bank-study-resources-all-10-subjects-2763) are the **same 2,170-question bank** — use one, not both.
-- [nsctprep.com](https://nsctprep.com) and [nscttest.com](https://nscttest.com) also reuse that 2,170-question core. Their unique value is the **mock engine and interactive tools**, not new questions.
-- Scribd/Studocu "NSCT 2026" documents appear to be reuploads of the community bank. Avoid paying.
-- T4Tutorials' landing-page dates still refer to 2026 — use its topic MCQs, not its dates.
-- Any "official past paper", "confirmed passing mark" or paid registration offer that is not on `nsct.hec.gov.pk` or your university is a red flag.
 
 ## Contributing
 
